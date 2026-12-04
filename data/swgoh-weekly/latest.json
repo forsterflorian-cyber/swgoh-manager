@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T08:09:00.912Z",
+  "checkedAt": "2026-12-04T14:24:00.468Z",
   "source": "SWGOH Comlink /player (live game API)",
   "sourceMethod": "GitHub Actions service container",
   "notes": "Relic tier is relic.currentTier - 2; 3v3/5v5 and datacron expiry are not independently validated by this snapshot; game API results can lag in-game upgrades.",
@@ -30,9 +30,9 @@
           "ability": []
         },
         {
-          "definitionId": "ZUCKUSS:FIVE_STAR",
+          "definitionId": "ZUCKUSS:SIX_STAR",
           "gearTier": 13,
-          "rarity": 5,
+          "rarity": 6,
           "level": 85,
           "relicTier": 1,
           "rawRelicTier": 3,
@@ -141,7 +141,7 @@
         },
         {
           "definitionId": "JAWASCAVENGER:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -414,8 +414,8 @@
           "gearTier": 13,
           "rarity": 5,
           "level": 85,
-          "relicTier": 2,
-          "rawRelicTier": 4,
+          "relicTier": 4,
+          "rawRelicTier": 6,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -821,7 +821,7 @@
         },
         {
           "definitionId": "CLONEWARSCHEWBACCA:SEVEN_STAR",
-          "gearTier": 6,
+          "gearTier": 8,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -1041,7 +1041,7 @@
         },
         {
           "definitionId": "CORUSCANTUNDERWORLDPOLICE:SEVEN_STAR",
-          "gearTier": 8,
+          "gearTier": 10,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -1251,9 +1251,9 @@
         },
         {
           "definitionId": "EDRIOTWOTUBES:THREE_STAR",
-          "gearTier": 3,
+          "gearTier": 5,
           "rarity": 3,
-          "level": 13,
+          "level": 29,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -1261,7 +1261,7 @@
         },
         {
           "definitionId": "EETHKOTH:SEVEN_STAR",
-          "gearTier": 7,
+          "gearTier": 8,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -1271,7 +1271,7 @@
         },
         {
           "definitionId": "OMEGAS3:SEVEN_STAR",
-          "gearTier": 9,
+          "gearTier": 10,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -1340,9 +1340,9 @@
           "ability": []
         },
         {
-          "definitionId": "ADELPHIRANGER:THREE_STAR",
+          "definitionId": "ADELPHIRANGER:FOUR_STAR",
           "gearTier": 11,
-          "rarity": 3,
+          "rarity": 4,
           "level": 85,
           "relicTier": null,
           "rawRelicTier": 1,
@@ -1621,7 +1621,7 @@
         },
         {
           "definitionId": "TUSKENCHIEFTAIN:THREE_STAR",
-          "gearTier": 8,
+          "gearTier": 9,
           "rarity": 3,
           "level": 85,
           "relicTier": null,
@@ -1764,8 +1764,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 7,
-          "rawRelicTier": 9,
+          "relicTier": 8,
+          "rawRelicTier": 10,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -1871,11 +1871,11 @@
         },
         {
           "definitionId": "R5D4:SIX_STAR",
-          "gearTier": 11,
+          "gearTier": 13,
           "rarity": 6,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 5,
+          "rawRelicTier": 7,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -2151,7 +2151,7 @@
         },
         {
           "definitionId": "EWOKSCOUT:SEVEN_STAR",
-          "gearTier": 8,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2171,7 +2171,7 @@
         },
         {
           "definitionId": "NIGHTSISTERACOLYTE:SEVEN_STAR",
-          "gearTier": 10,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2301,7 +2301,7 @@
         },
         {
           "definitionId": "RANGETROOPER:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2351,11 +2351,11 @@
         },
         {
           "definitionId": "B1MERCDROID:FOUR_STAR",
-          "gearTier": 12,
+          "gearTier": 13,
           "rarity": 4,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 1,
+          "rawRelicTier": 3,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -2441,7 +2441,7 @@
         },
         {
           "definitionId": "SCARIFREBEL:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2471,7 +2471,7 @@
         },
         {
           "definitionId": "PAPLOO:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2511,7 +2511,7 @@
         },
         {
           "definitionId": "CROSSHAIRS3:SEVEN_STAR",
-          "gearTier": 10,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2564,8 +2564,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 1,
-          "rawRelicTier": 3,
+          "relicTier": 5,
+          "rawRelicTier": 7,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -2611,7 +2611,7 @@
         },
         {
           "definitionId": "KITFISTO:SEVEN_STAR",
-          "gearTier": 7,
+          "gearTier": 10,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2661,7 +2661,7 @@
         },
         {
           "definitionId": "NIGHTSISTERSPIRIT:SEVEN_STAR",
-          "gearTier": 9,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2711,7 +2711,7 @@
         },
         {
           "definitionId": "STORMTROOPER:SEVEN_STAR",
-          "gearTier": 9,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -2741,7 +2741,7 @@
         },
         {
           "definitionId": "LUMINARAUNDULI:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3281,11 +3281,11 @@
         },
         {
           "definitionId": "MAULHATEFUELED:SEVEN_STAR",
-          "gearTier": 12,
+          "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 8,
+          "rawRelicTier": 10,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -3531,7 +3531,7 @@
         },
         {
           "definitionId": "JUHANI:SEVEN_STAR",
-          "gearTier": 9,
+          "gearTier": 10,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3671,7 +3671,7 @@
         },
         {
           "definitionId": "TUSKENSHAMAN:SEVEN_STAR",
-          "gearTier": 10,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3781,7 +3781,7 @@
         },
         {
           "definitionId": "DEATHTROOPER:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3800,6 +3800,16 @@
           "ability": []
         },
         {
+          "definitionId": "MOROFF:THREE_STAR",
+          "gearTier": 5,
+          "rarity": 3,
+          "level": 27,
+          "relicTier": null,
+          "rawRelicTier": 1,
+          "equippedStatModCount": 0,
+          "ability": []
+        },
+        {
           "definitionId": "VEL:SEVEN_STAR",
           "gearTier": 13,
           "rarity": 7,
@@ -3811,7 +3821,7 @@
         },
         {
           "definitionId": "DATHCHA:SEVEN_STAR",
-          "gearTier": 9,
+          "gearTier": 11,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3854,8 +3864,8 @@
           "gearTier": 13,
           "rarity": 6,
           "level": 85,
-          "relicTier": 2,
-          "rawRelicTier": 4,
+          "relicTier": 5,
+          "rawRelicTier": 7,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -3901,7 +3911,7 @@
         },
         {
           "definitionId": "SNOWTROOPER:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -4727,9 +4737,342 @@
         },
         {
           "tag": [],
-          "affix": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "23715313",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "47838207",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside"
+              ],
+              "targetRule": "target_datacron_darkside",
+              "abilityId": "datacron_alignment_generic_026",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_darkside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "54867629",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "49256236",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_droid",
+              "abilityId": "datacron_faction_droid_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_droid"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "16118158",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "78914742",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_triplezero",
+              "abilityId": "datacron_character_generic_054",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_triplezero"
+            }
+          ],
           "rerollOption": [],
           "id": "lxI3TEASTNm7cjUw8ERMJA",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 2,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "42295513",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "20155107",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside"
+              ],
+              "targetRule": "target_datacron_lightside",
+              "abilityId": "datacron_alignment_generic_016",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_lightside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "8563109",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "7634778",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_mandalorian",
+              "abilityId": "datacron_faction_generic_005",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_mandalorian"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "92249398",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "85120296",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_mandalorebokatan",
+              "abilityId": "datacron_character_mandalorebokatan_002",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_mandalorbokatan"
+            }
+          ],
+          "rerollOption": [],
+          "id": "c1WIu33GRUqCIeQVtv_gBw",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 1,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [],
+          "rerollOption": [],
+          "id": "nWTk2nOFTH-LBHt_VActfg",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 0,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "12398960",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "17669986",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside"
+              ],
+              "targetRule": "target_datacron_darkside",
+              "abilityId": "datacron_alignment_generic_026",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_darkside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "8129275",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "33046959",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_droid",
+              "abilityId": "datacron_faction_generic_033",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_droid"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "41183470",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "42895260",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_kxsecuritydroid",
+              "abilityId": "datacron_character_kxsecuritydroid_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_kxsecuritydroid"
+            }
+          ],
+          "rerollOption": [],
+          "id": "Yy8jhAJBTPGSQZbmcqKpGg",
           "setId": 37,
           "templateId": "datacron_set_37_base",
           "locked": false,
@@ -4741,7 +5084,7 @@
       "datacronVerified": true,
       "arena": {
         "playerSkillRating": {
-          "skillRating": 3152
+          "skillRating": 3162
         },
         "playerRankStatus": {
           "leagueId": "KYBER",
@@ -5165,9 +5508,9 @@
           "ability": []
         },
         {
-          "definitionId": "YODADSV:FOUR_STAR",
+          "definitionId": "YODADSV:FIVE_STAR",
           "gearTier": 13,
-          "rarity": 4,
+          "rarity": 5,
           "level": 85,
           "relicTier": 2,
           "rawRelicTier": 4,
@@ -5486,11 +5829,11 @@
         },
         {
           "definitionId": "JAXXON:FOUR_STAR",
-          "gearTier": 12,
+          "gearTier": 13,
           "rarity": 4,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 2,
+          "rawRelicTier": 4,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -5996,9 +6339,9 @@
         },
         {
           "definitionId": "EDRIOTWOTUBES:THREE_STAR",
-          "gearTier": 3,
+          "gearTier": 5,
           "rarity": 3,
-          "level": 13,
+          "level": 27,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -6086,11 +6429,11 @@
         },
         {
           "definitionId": "ADELPHIRANGER:FOUR_STAR",
-          "gearTier": 12,
+          "gearTier": 13,
           "rarity": 4,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 2,
+          "rawRelicTier": 4,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -6099,8 +6442,8 @@
           "gearTier": 13,
           "rarity": 4,
           "level": 85,
-          "relicTier": 0,
-          "rawRelicTier": 2,
+          "relicTier": 2,
+          "rawRelicTier": 4,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -7059,8 +7402,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 3,
-          "rawRelicTier": 5,
+          "relicTier": 6,
+          "rawRelicTier": 8,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -8175,9 +8518,9 @@
           "ability": []
         },
         {
-          "definitionId": "REMNANTSNOWCOMMANDER:FIVE_STAR",
+          "definitionId": "REMNANTSNOWCOMMANDER:SIX_STAR",
           "gearTier": 13,
-          "rarity": 5,
+          "rarity": 6,
           "level": 85,
           "relicTier": 4,
           "rawRelicTier": 6,
@@ -8545,6 +8888,16 @@
           "ability": []
         },
         {
+          "definitionId": "MOROFF:THREE_STAR",
+          "gearTier": 5,
+          "rarity": 3,
+          "level": 25,
+          "relicTier": null,
+          "rawRelicTier": 1,
+          "equippedStatModCount": 0,
+          "ability": []
+        },
+        {
           "definitionId": "VEL:SEVEN_STAR",
           "gearTier": 13,
           "rarity": 7,
@@ -8595,9 +8948,9 @@
           "ability": []
         },
         {
-          "definitionId": "CARSONTEVA:SIX_STAR",
+          "definitionId": "CARSONTEVA:SEVEN_STAR",
           "gearTier": 13,
-          "rarity": 6,
+          "rarity": 7,
           "level": 85,
           "relicTier": 5,
           "rawRelicTier": 7,
@@ -8669,8 +9022,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 5,
-          "rawRelicTier": 7,
+          "relicTier": 7,
+          "rawRelicTier": 9,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -10097,9 +10450,498 @@
         },
         {
           "tag": [],
-          "affix": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "44798113",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "11279535",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside"
+              ],
+              "targetRule": "target_datacron_darkside",
+              "abilityId": "datacron_alignment_generic_028",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_darkside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "32197726",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "43261890",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_droid",
+              "abilityId": "datacron_faction_generic_014",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_droid"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "10085504",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "39648936",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_4lom",
+              "abilityId": "datacron_character_4lom_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_4lom"
+            }
+          ],
           "rerollOption": [],
           "id": "usxIzfpuRemdGe_0-LqmAg",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 0,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "43703293",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "2195286",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside"
+              ],
+              "targetRule": "target_datacron_darkside",
+              "abilityId": "datacron_alignment_generic_009",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_darkside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 55,
+              "statValue": "11931265",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 55,
+              "statValue": "17607491",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_droid",
+              "abilityId": "datacron_faction_generic_033",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_droid"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "15008360",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "62511828",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_sm33",
+              "abilityId": "datacron_character_sm33_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_sm33"
+            }
+          ],
+          "rerollOption": [],
+          "id": "J2x8R7N1Qzyq4j4-eu6Sfg",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 0,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "14570470",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "49025824",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside"
+              ],
+              "targetRule": "target_datacron_lightside",
+              "abilityId": "datacron_alignment_generic_024",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_lightside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "29728515",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "64275673",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_mandalorian",
+              "abilityId": "datacron_faction_mandalorian_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_mandalorian"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 16,
+              "statValue": "44659944",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "97571986",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_padawansabine",
+              "abilityId": "datacron_character_padawansabine_001",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_padawansabine"
+            }
+          ],
+          "rerollOption": [],
+          "id": "B4K3cIavSWWKTSmPMlsrqg",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 1,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "4303458",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 26,
+              "statValue": "49460683",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside"
+              ],
+              "targetRule": "target_datacron_lightside",
+              "abilityId": "datacron_alignment_generic_022",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_lightside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "32044211",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "7267515",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_mandalorian",
+              "abilityId": "datacron_faction_generic_018",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_mandalorian"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 18,
+              "statValue": "37535022",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "64829132",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside",
+                "mandalorian"
+              ],
+              "targetRule": "target_datacron_mandalorebokatan",
+              "abilityId": "datacron_character_mandalorebokatan_002",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": "tex.charui_mandalorbokatan"
+            }
+          ],
+          "rerollOption": [],
+          "id": "IXIPBEiMSuq795IzfcYr_w",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 2,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 25,
+              "statValue": "45166946",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "2847419",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "lightside"
+              ],
+              "targetRule": "target_datacron_lightside",
+              "abilityId": "datacron_alignment_generic_029",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": "tex.datacronui_affix_lightside"
+            }
+          ],
+          "rerollOption": [],
+          "id": "MuLB0alfQRCTcxbyC5SA8Q",
+          "setId": 37,
+          "templateId": "datacron_set_37_base",
+          "locked": false,
+          "rerollIndex": 0,
+          "rerollCount": 0,
+          "focused": false
+        },
+        {
+          "tag": [],
+          "affix": [],
+          "rerollOption": [],
+          "id": "h_mD-ZZRTJK42X5oG4dQiw",
           "setId": 37,
           "templateId": "datacron_set_37_base",
           "locked": false,
@@ -10111,7 +10953,7 @@
       "datacronVerified": true,
       "arena": {
         "playerSkillRating": {
-          "skillRating": 3327
+          "skillRating": 3322
         },
         "playerRankStatus": {
           "leagueId": "KYBER",
