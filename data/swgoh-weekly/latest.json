@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T22:56:58.675Z",
+  "checkedAt": "2026-12-18T12:03:26.664Z",
   "source": "SWGOH Comlink /player (live game API)",
   "sourceMethod": "GitHub Actions service container",
   "notes": "Relic tier is relic.currentTier - 2; 3v3/5v5 and datacron expiry are not independently validated by this snapshot; game API results can lag in-game upgrades.",
@@ -30,12 +30,12 @@
           "ability": []
         },
         {
-          "definitionId": "ZUCKUSS:SIX_STAR",
+          "definitionId": "ZUCKUSS:SEVEN_STAR",
           "gearTier": 13,
-          "rarity": 6,
+          "rarity": 7,
           "level": 85,
-          "relicTier": 1,
-          "rawRelicTier": 3,
+          "relicTier": 4,
+          "rawRelicTier": 6,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -930,6 +930,16 @@
           "ability": []
         },
         {
+          "definitionId": "GENERALMERRICK:THREE_STAR",
+          "gearTier": 7,
+          "rarity": 3,
+          "level": 47,
+          "relicTier": null,
+          "rawRelicTier": 1,
+          "equippedStatModCount": 0,
+          "ability": []
+        },
+        {
           "definitionId": "BADBATCHWRECKER:SEVEN_STAR",
           "gearTier": 13,
           "rarity": 7,
@@ -1251,9 +1261,9 @@
         },
         {
           "definitionId": "EDRIOTWOTUBES:THREE_STAR",
-          "gearTier": 6,
+          "gearTier": 8,
           "rarity": 3,
-          "level": 39,
+          "level": 51,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -1621,7 +1631,7 @@
         },
         {
           "definitionId": "TUSKENCHIEFTAIN:THREE_STAR",
-          "gearTier": 9,
+          "gearTier": 10,
           "rarity": 3,
           "level": 85,
           "relicTier": null,
@@ -2350,9 +2360,9 @@
           "ability": []
         },
         {
-          "definitionId": "B1MERCDROID:FIVE_STAR",
+          "definitionId": "B1MERCDROID:SIX_STAR",
           "gearTier": 13,
-          "rarity": 5,
+          "rarity": 6,
           "level": 85,
           "relicTier": 1,
           "rawRelicTier": 3,
@@ -3070,12 +3080,12 @@
           "ability": []
         },
         {
-          "definitionId": "CINTA:SIX_STAR",
+          "definitionId": "CINTA:SEVEN_STAR",
           "gearTier": 13,
-          "rarity": 6,
+          "rarity": 7,
           "level": 85,
-          "relicTier": 5,
-          "rawRelicTier": 7,
+          "relicTier": 6,
+          "rawRelicTier": 8,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -3341,7 +3351,7 @@
         },
         {
           "definitionId": "EMBOANDKEIBU:SEVEN_STAR",
-          "gearTier": 10,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -3811,9 +3821,9 @@
         },
         {
           "definitionId": "MOROFF:THREE_STAR",
-          "gearTier": 6,
+          "gearTier": 7,
           "rarity": 3,
-          "level": 31,
+          "level": 43,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -3831,7 +3841,7 @@
         },
         {
           "definitionId": "DATHCHA:SEVEN_STAR",
-          "gearTier": 11,
+          "gearTier": 12,
           "rarity": 7,
           "level": 85,
           "relicTier": null,
@@ -5193,11 +5203,11 @@
       "datacronVerified": true,
       "arena": {
         "playerSkillRating": {
-          "skillRating": 3160
+          "skillRating": 3085
         },
         "playerRankStatus": {
           "leagueId": "KYBER",
-          "divisionId": 15
+          "divisionId": 10
         }
       }
     },
@@ -5247,9 +5257,9 @@
           "ability": []
         },
         {
-          "definitionId": "LUKESTARKILLER:FOUR_STAR",
+          "definitionId": "LUKESTARKILLER:FIVE_STAR",
           "gearTier": 13,
-          "rarity": 4,
+          "rarity": 5,
           "level": 85,
           "relicTier": 2,
           "rawRelicTier": 4,
@@ -6127,6 +6137,16 @@
           "ability": []
         },
         {
+          "definitionId": "GENERALMERRICK:THREE_STAR",
+          "gearTier": 8,
+          "rarity": 3,
+          "level": 49,
+          "relicTier": null,
+          "rawRelicTier": 1,
+          "equippedStatModCount": 0,
+          "ability": []
+        },
+        {
           "definitionId": "BADBATCHWRECKER:SEVEN_STAR",
           "gearTier": 13,
           "rarity": 7,
@@ -6450,7 +6470,7 @@
           "definitionId": "EDRIOTWOTUBES:THREE_STAR",
           "gearTier": 7,
           "rarity": 3,
-          "level": 41,
+          "level": 45,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -6521,8 +6541,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 7,
-          "rawRelicTier": 9,
+          "relicTier": 8,
+          "rawRelicTier": 10,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -6537,9 +6557,9 @@
           "ability": []
         },
         {
-          "definitionId": "ADELPHIRANGER:FOUR_STAR",
+          "definitionId": "ADELPHIRANGER:FIVE_STAR",
           "gearTier": 13,
-          "rarity": 4,
+          "rarity": 5,
           "level": 85,
           "relicTier": 2,
           "rawRelicTier": 4,
@@ -7231,8 +7251,8 @@
           "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": 5,
-          "rawRelicTier": 7,
+          "relicTier": 6,
+          "rawRelicTier": 8,
           "equippedStatModCount": 6,
           "ability": []
         },
@@ -7547,9 +7567,9 @@
           "ability": []
         },
         {
-          "definitionId": "B1MERCDROID:FIVE_STAR",
+          "definitionId": "B1MERCDROID:SIX_STAR",
           "gearTier": 13,
-          "rarity": 5,
+          "rarity": 6,
           "level": 85,
           "relicTier": 2,
           "rawRelicTier": 4,
@@ -8538,11 +8558,11 @@
         },
         {
           "definitionId": "EMBOANDKEIBU:SEVEN_STAR",
-          "gearTier": 12,
+          "gearTier": 13,
           "rarity": 7,
           "level": 85,
-          "relicTier": null,
-          "rawRelicTier": 1,
+          "relicTier": 5,
+          "rawRelicTier": 7,
           "equippedStatModCount": 0,
           "ability": []
         },
@@ -9008,9 +9028,9 @@
         },
         {
           "definitionId": "MOROFF:THREE_STAR",
-          "gearTier": 6,
+          "gearTier": 7,
           "rarity": 3,
-          "level": 35,
+          "level": 43,
           "relicTier": null,
           "rawRelicTier": 1,
           "equippedStatModCount": 0,
@@ -11134,6 +11154,16 @@
               "requiredUnitTier": 2,
               "requiredRelicTier": 1,
               "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 48,
+              "statValue": "4415079",
+              "requiredUnitTier": 2,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
             }
           ],
           "rerollOption": [],
@@ -11179,6 +11209,49 @@
               "requiredUnitTier": 2,
               "requiredRelicTier": 1,
               "scopeIcon": "tex.datacronui_affix_darkside"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "39711874",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "37099827",
+              "requiredUnitTier": 4,
+              "requiredRelicTier": 1,
+              "scopeIcon": ""
+            },
+            {
+              "tag": [
+                "darkside",
+                "droid"
+              ],
+              "targetRule": "target_datacron_droid",
+              "abilityId": "datacron_faction_generic_033",
+              "statType": 1,
+              "statValue": "0",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 6,
+              "scopeIcon": "tex.datacronui_affix_droid"
+            },
+            {
+              "tag": [],
+              "targetRule": "",
+              "abilityId": "",
+              "statType": 17,
+              "statValue": "72954453",
+              "requiredUnitTier": 0,
+              "requiredRelicTier": 8,
+              "scopeIcon": ""
             }
           ],
           "rerollOption": [],
@@ -11194,11 +11267,11 @@
       "datacronVerified": true,
       "arena": {
         "playerSkillRating": {
-          "skillRating": 3239
+          "skillRating": 3313
         },
         "playerRankStatus": {
           "leagueId": "KYBER",
-          "divisionId": 15
+          "divisionId": 20
         }
       }
     }
